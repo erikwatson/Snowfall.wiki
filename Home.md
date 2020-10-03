@@ -7,4 +7,4 @@ It comes with a [Visual Config Editor](https://erikwatson.github.io/snowfall.js/
 
 ## About the Author 
 
-Created by [Erik Watson](https://erikwatson.me), a Web and Video Game developer from Mid Wales. 
+Created by [Erik Watson](https://erikwatson.me), a Web and Video Game developer from Wales. 
