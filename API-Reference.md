@@ -1,17 +1,20 @@
-## Description
+# Description
 
 Snowfall.js is designed to be largely config free if you want it to be, however you are able to make changes to change the properties of the snow, etc either as a one-off with a config object or, if you like, while the application is running.
 
-## Contents 
+# Contents 
 
-* [Start and Configure](#start-and-configure)
-* [Background](#background)
-* [Snowflakes](#snowflakes)
-* [Waves](#waves)
-* [Gravity](#gravity)
-* [Wind](#wind)
+* [Configure everything at Startup](#configure-everything-at-startup)
+  * [Configure](#configure)
+* [Configure individual properties while Running ](#configure-individual-properties-while-running)
+  * [Background](#background)
+  * [Snowflakes](#snowflakes)
+  * [Waves](#waves)
+  * [Gravity](#gravity)
+  * [Wind](#wind)
 
-## Start and Configure
+# Configure everything at Startup
+## Configure
 
 ```js
 // config: An object full of configuration settings
@@ -40,6 +43,7 @@ The following is the layout of the expected Config object
 }
 ```
 
+# Configure individual properties while Running 
 ## Background
 
 ### Change the background colour 
